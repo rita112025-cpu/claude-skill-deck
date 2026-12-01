@@ -1,6 +1,6 @@
 // 由 sync-skills.mjs 產生，不要手動修改。
 window.SKILL_DECK = {
-  "generatedAt": "2026-10-26",
+  "generatedAt": "2026-12-01",
   "skills": [
     {
       "name": "fe-issue",
@@ -156,6 +156,23 @@ window.SKILL_DECK = {
       "notes": []
     },
     {
+      "name": "dwg-to-revit-shell",
+      "category": "build",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "只有 DWG 時，建立 Revit 建築外殼草模（樓層、柱、牆、板、梁、門、樓梯等）的流程與 Dynamo 腳本。",
+      "when": "說「只有 dwg 能建 revit 嗎」「用 CAD 平面圖建模」「寫 Dynamo 腳本建牆／柱／梁／板」「DWG 轉 Revit 建築結構」時啟動。",
+      "translated": true,
+      "source": "手動放置",
+      "sourceUrl": "",
+      "installedAt": "",
+      "license": "",
+      "notes": []
+    },
+    {
       "name": "fe-code-review",
       "category": "verify",
       "manual": false,
@@ -233,6 +250,23 @@ window.SKILL_DECK = {
       ],
       "desc": "宣稱完成、修好或通過之前，先實際跑驗證指令並看到結果。",
       "when": "",
+      "translated": true,
+      "source": "手動放置",
+      "sourceUrl": "",
+      "installedAt": "",
+      "license": "",
+      "notes": []
+    },
+    {
+      "name": "autocad-batch-plot-pdf",
+      "category": "verify",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "用 AutoCAD 的 accoreconsole 批次把資料夾內所有 DWG 出成 PDF，沿用每張圖已存好的版面設定。",
+      "when": "說「批次出圖」「所有 dwg 出 pdf」「照 XXX.dwg 已設定好的出圖」時啟動。",
       "translated": true,
       "source": "手動放置",
       "sourceUrl": "",
@@ -454,6 +488,40 @@ window.SKILL_DECK = {
       ],
       "desc": "遇到 bug 或測試失敗，先查出根因再修，沒查完不提修正。",
       "when": "",
+      "translated": true,
+      "source": "手動放置",
+      "sourceUrl": "",
+      "installedAt": "",
+      "license": "",
+      "notes": []
+    },
+    {
+      "name": "autocad-command-line-white-bar",
+      "category": "debug2",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "AutoCAD（MEP 2027）圖面中間出現全寬白條、拖不動，或命令列不見了的固定排查與修法。",
+      "when": "說「AutoCAD 中間有白條拖不動」「命令列不見」「命令列跑到另一個螢幕」「拔外接螢幕後 AutoCAD 畫面怪怪的」時啟動。",
+      "translated": true,
+      "source": "手動放置",
+      "sourceUrl": "",
+      "installedAt": "",
+      "license": "",
+      "notes": []
+    },
+    {
+      "name": "navisworks-model-not-visible",
+      "category": "debug2",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "Navisworks 附加或匯入 .nwc/.nwd/.nwf 後看不到模型、位置飄走的固定排查流程。",
+      "when": "說「匯進 NWC 卻看不到」「匯入模型找不到」「SIG 離 AR 很遠」「附加後位置不對」「模型沒出現在畫面」時啟動。",
       "translated": true,
       "source": "手動放置",
       "sourceUrl": "",
@@ -1117,6 +1185,23 @@ window.SKILL_DECK = {
       ],
       "desc": "汐東捷運 SCADA 拉線箱規範查核：連續彎頭數、導線管尺寸、彎曲半徑、箱體材質與 IP、檢修空間、接地、標示，並可追溯原始 PDF 頁碼。",
       "when": "查核拉線箱或接線盒設置，或要追溯規範出處與證據層級時啟動。",
+      "translated": true,
+      "source": "手動放置",
+      "sourceUrl": "",
+      "installedAt": "",
+      "license": "",
+      "notes": []
+    },
+    {
+      "name": "scada-upload-register",
+      "category": "kb",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "依 SharePoint 截圖更新各站「上傳檔案登記表.xlsx」，含時間換算與版次小寫規則。",
+      "when": "說「幫我更新上傳登記表」「登記新上傳的 rvt」「版次改小寫」時啟動。",
       "translated": true,
       "source": "手動放置",
       "sourceUrl": "",
