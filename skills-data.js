@@ -173,6 +173,127 @@ window.SKILL_DECK = {
       "notes": []
     },
     {
+      "name": "design",
+      "category": "build",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "綜合設計 skill：品牌識別、Logo、CIP 企業識別、圖示、橫幅、社群圖與 HTML 簡報。",
+      "when": "說「設計 logo」「做 CIP」「產生圖示」「社群圖」「品牌識別」時啟動。Logo 與圖示生成會呼叫 Gemini 等外部 AI 服務。",
+      "translated": true,
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "installedAt": "2026-12-01",
+      "license": "MIT",
+      "notes": []
+    },
+    {
+      "name": "design-system",
+      "category": "build",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "三層 design token（primitive→semantic→component）、CSS 變數、間距與字級尺度、元件規格。",
+      "when": "說「design token」「設計系統」「元件規格」或要做符合品牌規範的簡報時啟動。",
+      "translated": true,
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "installedAt": "2026-12-01",
+      "license": "MIT",
+      "notes": []
+    },
+    {
+      "name": "ui-styling",
+      "category": "build",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "用 shadcn/ui（Radix + Tailwind）與 Tailwind CSS 做無障礙介面、主題與深色模式。",
+      "when": "做 UI 元件（對話框、下拉選單、表單、表格）、響應式版面、主題色或深色模式時啟動。",
+      "translated": true,
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "installedAt": "2026-12-01",
+      "license": "MIT",
+      "notes": []
+    },
+    {
+      "name": "banner-design",
+      "category": "build",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "設計社群、廣告、網站主視覺與印刷用橫幅，提供多種美術方向。",
+      "when": "說「設計橫幅」「做 banner」「FB／IG／YouTube 封面」「網站主視覺」時啟動。",
+      "translated": true,
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "installedAt": "2026-12-01",
+      "license": "MIT",
+      "notes": []
+    },
+    {
+      "name": "taste-skill",
+      "category": "build",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "反「AI 味」的前端 skill（tasteskill 2.5.1）：平實文案、一屏一段、真實照片與產品 UI，並在瀏覽器中檢查。",
+      "when": "做或改公司、產品、SaaS、AI、遊戲網站與著陸頁，或說頁面「看起來很模板」「像 AI 做的」時啟動。指令名稱是 /design-taste-frontend。",
+      "translated": true,
+      "source": "Leonxlnx/taste-skill",
+      "sourceUrl": "https://github.com/Leonxlnx/taste-skill",
+      "installedAt": "2026-12-01",
+      "license": "",
+      "notes": [
+        "SKILL.md 裡的 name 是 design-taste-frontend"
+      ]
+    },
+    {
+      "name": "clone-website",
+      "category": "build",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "把現有網頁重建成可在本機運作的程式碼，還原內容、素材、響應式版面與互動。",
+      "when": "說「複製這個網站」「重建這個頁面」「逆向這個 Framer 網站」時啟動。原本是給 ai-website-cloner-template 專案用的，在其他專案可能不完整。",
+      "translated": true,
+      "source": "JCodesMore/ai-website-cloner-template",
+      "sourceUrl": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "installedAt": "2026-12-01",
+      "license": "",
+      "notes": []
+    },
+    {
+      "name": "scroll-world",
+      "category": "build",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "用 Higgsfield 生成場景與運鏡，做出捲動時鏡頭連續飛越的 3D 世界著陸頁。",
+      "when": "想要「3D 世界」主視覺、捲動電影感或微縮場景著陸頁時啟動。會用 Monid／Higgsfield 付費生成影片，使用前先確認費用。",
+      "translated": true,
+      "source": "oso95/scroll-world",
+      "sourceUrl": "https://github.com/oso95/scroll-world",
+      "installedAt": "2026-12-01",
+      "license": "",
+      "notes": []
+    },
+    {
       "name": "fe-code-review",
       "category": "verify",
       "manual": false,
@@ -326,6 +447,23 @@ window.SKILL_DECK = {
       "notes": []
     },
     {
+      "name": "archify-pr",
+      "category": "mr",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "用架構、流程、序列等圖解說明 git 分支、diff、GitHub PR 或 GitLab MR 的變更。",
+      "when": "要解說分支或 PR／MR 的變更，或 PR 涉及架構、流程、schema 變動時啟動。需要搭配 archify。",
+      "translated": true,
+      "source": "tt-a1i/archify",
+      "sourceUrl": "https://github.com/tt-a1i/archify",
+      "installedAt": "2026-12-01",
+      "license": "Apache-2.0",
+      "notes": []
+    },
+    {
       "name": "mcp-builder",
       "category": "ai",
       "manual": false,
@@ -459,6 +597,23 @@ window.SKILL_DECK = {
       "sourceUrl": "",
       "installedAt": "",
       "license": "",
+      "notes": []
+    },
+    {
+      "name": "archify",
+      "category": "arch",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "把需求、Mermaid 或程式碼做成可互動的架構、流程、序列、ERD 等 10 類圖表，輸出獨立 HTML；也能分析 repo 架構健康度。",
+      "when": "說「畫架構圖」「流程圖」「序列圖」「做成一頁說明」，或要分析 repo 耦合與重構範圍時啟動。",
+      "translated": true,
+      "source": "tt-a1i/archify",
+      "sourceUrl": "https://github.com/tt-a1i/archify",
+      "installedAt": "2026-12-01",
+      "license": "Apache-2.0",
       "notes": []
     },
     {
@@ -612,6 +767,23 @@ window.SKILL_DECK = {
       "sourceUrl": "",
       "installedAt": "",
       "license": "MIT",
+      "notes": []
+    },
+    {
+      "name": "brand",
+      "category": "writing",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "品牌聲調、視覺識別、訊息架構與素材管理，確保品牌一致性。",
+      "when": "寫品牌內容、定語氣、做行銷素材、檢查是否符合品牌規範或風格指南時啟動。",
+      "translated": true,
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "installedAt": "2026-12-01",
+      "license": "",
       "notes": []
     },
     {
@@ -1087,6 +1259,40 @@ window.SKILL_DECK = {
       "source": "手動放置",
       "sourceUrl": "",
       "installedAt": "",
+      "license": "",
+      "notes": []
+    },
+    {
+      "name": "slides",
+      "category": "video",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "用 Chart.js 與 design token 做策略型 HTML 簡報，含文案公式與簡報結構建議。",
+      "when": "要做有圖表、講策略或數據的 HTML 簡報時啟動。",
+      "translated": true,
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "installedAt": "2026-12-01",
+      "license": "",
+      "notes": []
+    },
+    {
+      "name": "frontend-slides",
+      "category": "video",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "從零或由 PPT／PPTX 轉換，做出動畫豐富的單一 HTML 簡報，用視覺探索幫你選風格。",
+      "when": "說「做簡報」「PPT 轉網頁」「準備演講或提案投影片」時啟動。",
+      "translated": true,
+      "source": "zarazhangrui/frontend-slides",
+      "sourceUrl": "https://github.com/zarazhangrui/frontend-slides",
+      "installedAt": "2026-12-01",
       "license": "",
       "notes": []
     },

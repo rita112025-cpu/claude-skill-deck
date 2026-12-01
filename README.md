@@ -43,7 +43,7 @@
 
 <!-- skills:start -->
 
-共 71 個（手動 1、自動 70），2026-12-01 同步。這一段由 `sync-skills.mjs` 產生，不要手動修改。
+共 83 個（手動 1、自動 82），2026-12-01 同步。這一段由 `sync-skills.mjs` 產生，不要手動修改。
 
 ### 開工前（4）
 
@@ -54,7 +54,7 @@
 | `/brainstorming` | 自動 | 任何專案 | 動手前先釐清需求與設計，經討論並取得你同意後才實作。 | 手動放置 |
 | `/writing-plans` | 自動 | 任何專案 | 有規格的多步驟任務，動手前先寫成可照做的實作計畫。 | 手動放置 |
 
-### 寫程式時（6）
+### 寫程式時（13）
 
 | 指令 | 觸發 | 範圍 | 用途 | 來源 |
 |---|---|---|---|---|
@@ -64,6 +64,13 @@
 | `/ui-ux-pro-max` | 自動 | 任何專案 | 查詢 UI/UX 風格、配色、字體與規範，用來設計與檢查介面。 | 手動放置 |
 | `/developing-with-streamlit` | 自動 | 任何專案 | 所有 Streamlit 工作：建立、修改、除錯、美化、主題、效能與部署，也含自訂元件；依已安裝版本載入對應文件。 | 手動放置 |
 | `/dwg-to-revit-shell` | 自動 | 任何專案 | 只有 DWG 時，建立 Revit 建築外殼草模（樓層、柱、牆、板、梁、門、樓梯等）的流程與 Dynamo 腳本。 | 手動放置 |
+| `/design` | 自動 | 任何專案 | 綜合設計 skill：品牌識別、Logo、CIP 企業識別、圖示、橫幅、社群圖與 HTML 簡報。 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| `/design-system` | 自動 | 任何專案 | 三層 design token（primitive→semantic→component）、CSS 變數、間距與字級尺度、元件規格。 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| `/ui-styling` | 自動 | 任何專案 | 用 shadcn/ui（Radix + Tailwind）與 Tailwind CSS 做無障礙介面、主題與深色模式。 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| `/banner-design` | 自動 | 任何專案 | 設計社群、廣告、網站主視覺與印刷用橫幅，提供多種美術方向。 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| `/taste-skill` | 自動 | 任何專案 | 反「AI 味」的前端 skill（tasteskill 2.5.1）：平實文案、一屏一段、真實照片與產品 UI，並在瀏覽器中檢查。 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) |
+| `/clone-website` | 自動 | 任何專案 | 把現有網頁重建成可在本機運作的程式碼，還原內容、素材、響應式版面與互動。 | [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) |
+| `/scroll-world` | 自動 | 任何專案 | 用 Higgsfield 生成場景與運鏡，做出捲動時鏡頭連續飛越的 3D 世界著陸頁。 | [oso95/scroll-world](https://github.com/oso95/scroll-world) |
 
 ### 交付前（6）
 
@@ -76,13 +83,14 @@
 | `/verification-before-completion` | 自動 | 任何專案 | 宣稱完成、修好或通過之前，先實際跑驗證指令並看到結果。 | 手動放置 |
 | `/autocad-batch-plot-pdf` | 自動 | 任何專案 | 用 AutoCAD 的 accoreconsole 批次把資料夾內所有 DWG 出成 PDF，沿用每張圖已存好的版面設定。 | 手動放置 |
 
-### MR 與發版（3）
+### MR 與發版（4）
 
 | 指令 | 觸發 | 範圍 | 用途 | 來源 |
 |---|---|---|---|---|
 | `/fe-mr-generator` | 自動 | 任何專案 | 產生 Merge Request 的標題與描述。 | 手動放置 |
 | `/fe-mr-review` | 自動 | 任何專案 | AI 先審 GitLab MR，列出要人工確認的項目；也能分析並回覆 review comment。 | 手動放置 |
 | `/changelog-generator` | 自動 | 任何專案 | 把 git commit 整理成使用者看得懂的更新說明。 | 手動放置 |
+| `/archify-pr` | 自動 | 任何專案 | 用架構、流程、序列等圖解說明 git 分支、diff、GitHub PR 或 GitLab MR 的變更。 | [tt-a1i/archify](https://github.com/tt-a1i/archify) |
 
 ### AI 工具開發（6）
 
@@ -102,6 +110,12 @@
 | `/i-have-adhd` | 手動 | 任何專案 | 把回覆改成 ADHD 友善的形狀：先給下一步、多步驟編號、每輪重述進度。 | 手動放置 |
 | `/using-superpowers` | 自動 | 任何專案 | 對話開始時先確立規則：只要有 skill 可能適用，回答前先呼叫它。 | 手動放置 |
 
+### 架構與模組設計（1）
+
+| 指令 | 觸發 | 範圍 | 用途 | 來源 |
+|---|---|---|---|---|
+| `/archify` | 自動 | 任何專案 | 把需求、Mermaid 或程式碼做成可互動的架構、流程、序列、ERD 等 10 類圖表，輸出獨立 HTML；也能分析 repo 架構健康度。 | [tt-a1i/archify](https://github.com/tt-a1i/archify) |
+
 ### 除錯與事後檢討（4）
 
 | 指令 | 觸發 | 範圍 | 用途 | 來源 |
@@ -120,13 +134,14 @@
 | `/subagent-driven-development` | 自動 | 任何專案 | 執行計畫時每項任務派新 subagent，逐項審查，最後整體審查。 | 手動放置 |
 | `/using-git-worktrees` | 自動 | 任何專案 | 開始功能開發前先確認有隔離工作區，沒有就建立 git worktree。 | 手動放置 |
 
-### 寫作與文件（1）
+### 寫作與文件（2）
 
 | 指令 | 觸發 | 範圍 | 用途 | 來源 |
 |---|---|---|---|---|
 | `/diagram-design` | 自動 | 任何專案 | 做品牌風格的圖表：架構圖、流程圖、時序圖、ER、時間軸、泳道、甘特、桑基、圖表等，輸出 HTML／SVG／PNG。 | 手動放置 |
+| `/brand` | 自動 | 任何專案 | 品牌聲調、視覺識別、訊息架構與素材管理，確保品牌一致性。 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 
-### 影片與動畫製作（28）
+### 影片與動畫製作（30）
 
 | 指令 | 觸發 | 範圍 | 用途 | 來源 |
 |---|---|---|---|---|
@@ -158,6 +173,8 @@
 | `/remotion-render` | 自動 | 任何專案 | 匯出（渲染）Remotion 影片。 | 手動放置 |
 | `/remotion-docs` | 自動 | 任何專案 | 搜尋 Remotion 官方文件。 | 手動放置 |
 | `/remotion-upgrade` | 自動 | 任何專案 | 升級 Remotion 與相關套件。 | 手動放置 |
+| `/slides` | 自動 | 任何專案 | 用 Chart.js 與 design token 做策略型 HTML 簡報，含文案公式與簡報結構建議。 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| `/frontend-slides` | 自動 | 任何專案 | 從零或由 PPT／PPTX 轉換，做出動畫豐富的單一 HTML 簡報，用視覺探索幫你選風格。 | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) |
 
 ### 專案知識庫（7）
 
