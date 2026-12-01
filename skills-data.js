@@ -1,6 +1,6 @@
 // 由 sync-skills.mjs 產生，不要手動修改。
 window.SKILL_DECK = {
-  "generatedAt": "2026-11-27",
+  "generatedAt": "2026-12-01",
   "skills": [
     {
       "name": "fe-issue",
@@ -156,6 +156,144 @@ window.SKILL_DECK = {
       "notes": []
     },
     {
+      "name": "dwg-to-revit-shell",
+      "category": "build",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "只有 DWG 時，建立 Revit 建築外殼草模（樓層、柱、牆、板、梁、門、樓梯等）的流程與 Dynamo 腳本。",
+      "when": "說「只有 dwg 能建 revit 嗎」「用 CAD 平面圖建模」「寫 Dynamo 腳本建牆／柱／梁／板」「DWG 轉 Revit 建築結構」時啟動。",
+      "translated": true,
+      "source": "手動放置",
+      "sourceUrl": "",
+      "installedAt": "",
+      "license": "",
+      "notes": []
+    },
+    {
+      "name": "design",
+      "category": "build",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "綜合設計 skill：品牌識別、Logo、CIP 企業識別、圖示、橫幅、社群圖與 HTML 簡報。",
+      "when": "說「設計 logo」「做 CIP」「產生圖示」「社群圖」「品牌識別」時啟動。Logo 與圖示生成會呼叫 Gemini 等外部 AI 服務。",
+      "translated": true,
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "installedAt": "2026-12-01",
+      "license": "MIT",
+      "notes": []
+    },
+    {
+      "name": "design-system",
+      "category": "build",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "三層 design token（primitive→semantic→component）、CSS 變數、間距與字級尺度、元件規格。",
+      "when": "說「design token」「設計系統」「元件規格」或要做符合品牌規範的簡報時啟動。",
+      "translated": true,
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "installedAt": "2026-12-01",
+      "license": "MIT",
+      "notes": []
+    },
+    {
+      "name": "ui-styling",
+      "category": "build",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "用 shadcn/ui（Radix + Tailwind）與 Tailwind CSS 做無障礙介面、主題與深色模式。",
+      "when": "做 UI 元件（對話框、下拉選單、表單、表格）、響應式版面、主題色或深色模式時啟動。",
+      "translated": true,
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "installedAt": "2026-12-01",
+      "license": "MIT",
+      "notes": []
+    },
+    {
+      "name": "banner-design",
+      "category": "build",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "設計社群、廣告、網站主視覺與印刷用橫幅，提供多種美術方向。",
+      "when": "說「設計橫幅」「做 banner」「FB／IG／YouTube 封面」「網站主視覺」時啟動。",
+      "translated": true,
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "installedAt": "2026-12-01",
+      "license": "MIT",
+      "notes": []
+    },
+    {
+      "name": "taste-skill",
+      "category": "build",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "反「AI 味」的前端 skill（tasteskill 2.5.1）：平實文案、一屏一段、真實照片與產品 UI，並在瀏覽器中檢查。",
+      "when": "做或改公司、產品、SaaS、AI、遊戲網站與著陸頁，或說頁面「看起來很模板」「像 AI 做的」時啟動。指令名稱是 /design-taste-frontend。",
+      "translated": true,
+      "source": "Leonxlnx/taste-skill",
+      "sourceUrl": "https://github.com/Leonxlnx/taste-skill",
+      "installedAt": "2026-12-01",
+      "license": "",
+      "notes": [
+        "SKILL.md 裡的 name 是 design-taste-frontend"
+      ]
+    },
+    {
+      "name": "clone-website",
+      "category": "build",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "把現有網頁重建成可在本機運作的程式碼，還原內容、素材、響應式版面與互動。",
+      "when": "說「複製這個網站」「重建這個頁面」「逆向這個 Framer 網站」時啟動。原本是給 ai-website-cloner-template 專案用的，在其他專案可能不完整。",
+      "translated": true,
+      "source": "JCodesMore/ai-website-cloner-template",
+      "sourceUrl": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "installedAt": "2026-12-01",
+      "license": "",
+      "notes": []
+    },
+    {
+      "name": "scroll-world",
+      "category": "build",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "用 Higgsfield 生成場景與運鏡，做出捲動時鏡頭連續飛越的 3D 世界著陸頁。",
+      "when": "想要「3D 世界」主視覺、捲動電影感或微縮場景著陸頁時啟動。會用 Monid／Higgsfield 付費生成影片，使用前先確認費用。",
+      "translated": true,
+      "source": "oso95/scroll-world",
+      "sourceUrl": "https://github.com/oso95/scroll-world",
+      "installedAt": "2026-12-01",
+      "license": "",
+      "notes": []
+    },
+    {
       "name": "fe-code-review",
       "category": "verify",
       "manual": false,
@@ -241,6 +379,23 @@ window.SKILL_DECK = {
       "notes": []
     },
     {
+      "name": "autocad-batch-plot-pdf",
+      "category": "verify",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "用 AutoCAD 的 accoreconsole 批次把資料夾內所有 DWG 出成 PDF，沿用每張圖已存好的版面設定。",
+      "when": "說「批次出圖」「所有 dwg 出 pdf」「照 XXX.dwg 已設定好的出圖」時啟動。",
+      "translated": true,
+      "source": "手動放置",
+      "sourceUrl": "",
+      "installedAt": "",
+      "license": "",
+      "notes": []
+    },
+    {
       "name": "fe-mr-generator",
       "category": "mr",
       "manual": false,
@@ -289,6 +444,23 @@ window.SKILL_DECK = {
       "sourceUrl": "",
       "installedAt": "",
       "license": "",
+      "notes": []
+    },
+    {
+      "name": "archify-pr",
+      "category": "mr",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "用架構、流程、序列等圖解說明 git 分支、diff、GitHub PR 或 GitLab MR 的變更。",
+      "when": "要解說分支或 PR／MR 的變更，或 PR 涉及架構、流程、schema 變動時啟動。需要搭配 archify。",
+      "translated": true,
+      "source": "tt-a1i/archify",
+      "sourceUrl": "https://github.com/tt-a1i/archify",
+      "installedAt": "2026-12-01",
+      "license": "Apache-2.0",
       "notes": []
     },
     {
@@ -428,6 +600,23 @@ window.SKILL_DECK = {
       "notes": []
     },
     {
+      "name": "archify",
+      "category": "arch",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "把需求、Mermaid 或程式碼做成可互動的架構、流程、序列、ERD 等 10 類圖表，輸出獨立 HTML；也能分析 repo 架構健康度。",
+      "when": "說「畫架構圖」「流程圖」「序列圖」「做成一頁說明」，或要分析 repo 耦合與重構範圍時啟動。",
+      "translated": true,
+      "source": "tt-a1i/archify",
+      "sourceUrl": "https://github.com/tt-a1i/archify",
+      "installedAt": "2026-12-01",
+      "license": "Apache-2.0",
+      "notes": []
+    },
+    {
       "name": "diagnosing-superpowers",
       "category": "debug2",
       "manual": false,
@@ -454,6 +643,40 @@ window.SKILL_DECK = {
       ],
       "desc": "遇到 bug 或測試失敗，先查出根因再修，沒查完不提修正。",
       "when": "",
+      "translated": true,
+      "source": "手動放置",
+      "sourceUrl": "",
+      "installedAt": "",
+      "license": "",
+      "notes": []
+    },
+    {
+      "name": "navisworks-model-not-visible",
+      "category": "debug2",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "Navisworks 附加或匯入 .nwc/.nwd/.nwf 後看不到模型、位置飄走的固定排查流程。",
+      "when": "說「匯進 NWC 卻看不到」「匯入模型找不到」「SIG 離 AR 很遠」「附加後位置不對」「模型沒出現在畫面」時啟動。",
+      "translated": true,
+      "source": "手動放置",
+      "sourceUrl": "",
+      "installedAt": "",
+      "license": "",
+      "notes": []
+    },
+    {
+      "name": "autocad-command-line-white-bar",
+      "category": "debug2",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "AutoCAD（MEP 2027）圖面中間出現全寬白條、拖不動，或命令列不見了的固定排查與修法。",
+      "when": "說「AutoCAD 中間有白條拖不動」「命令列不見」「命令列跑到另一個螢幕」「拔外接螢幕後 AutoCAD 畫面怪怪的」時啟動。",
       "translated": true,
       "source": "手動放置",
       "sourceUrl": "",
@@ -544,6 +767,23 @@ window.SKILL_DECK = {
       "sourceUrl": "",
       "installedAt": "",
       "license": "MIT",
+      "notes": []
+    },
+    {
+      "name": "brand",
+      "category": "writing",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "品牌聲調、視覺識別、訊息架構與素材管理，確保品牌一致性。",
+      "when": "寫品牌內容、定語氣、做行銷素材、檢查是否符合品牌規範或風格指南時啟動。",
+      "translated": true,
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "installedAt": "2026-12-01",
+      "license": "",
       "notes": []
     },
     {
@@ -1023,6 +1263,40 @@ window.SKILL_DECK = {
       "notes": []
     },
     {
+      "name": "slides",
+      "category": "video",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "用 Chart.js 與 design token 做策略型 HTML 簡報，含文案公式與簡報結構建議。",
+      "when": "要做有圖表、講策略或數據的 HTML 簡報時啟動。",
+      "translated": true,
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "installedAt": "2026-12-01",
+      "license": "",
+      "notes": []
+    },
+    {
+      "name": "frontend-slides",
+      "category": "video",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "從零或由 PPT／PPTX 轉換，做出動畫豐富的單一 HTML 簡報，用視覺探索幫你選風格。",
+      "when": "說「做簡報」「PPT 轉網頁」「準備演講或提案投影片」時啟動。",
+      "translated": true,
+      "source": "zarazhangrui/frontend-slides",
+      "sourceUrl": "https://github.com/zarazhangrui/frontend-slides",
+      "installedAt": "2026-12-01",
+      "license": "",
+      "notes": []
+    },
+    {
       "name": "er4-appendix-c-utility-routing",
       "category": "kb",
       "manual": false,
@@ -1098,59 +1372,8 @@ window.SKILL_DECK = {
       "locations": [
         "~/.claude/skills"
       ],
-      "desc": "依 SharePoint 截圖更新各站「_上傳檔案登記表.xlsx」，含時間換算、版次小寫規則（主版 v1／次版 v1.1）與檔名改小寫。",
+      "desc": "依 SharePoint 截圖更新各站「上傳檔案登記表.xlsx」，含時間換算與版次小寫規則。",
       "when": "說「幫我更新上傳登記表」「登記新上傳的 rvt」「版次改小寫」時啟動。",
-      "translated": true,
-      "source": "手動放置",
-      "sourceUrl": "",
-      "installedAt": "",
-      "license": "",
-      "notes": []
-    },
-    {
-      "name": "dwg-to-revit-shell",
-      "category": "kb",
-      "manual": false,
-      "anyProject": true,
-      "locations": [
-        "~/.claude/skills"
-      ],
-      "desc": "只有 DWG 時用 Dynamo 腳本建 Revit 建築外殼草模：樓層、柱、牆、板、梁、門、樓梯、帷幕牆等，含 DXF 轉檔與圖塊抽取工具。",
-      "when": "說「只有 dwg 能建 revit 嗎」「用 CAD 平面圖建模」「寫 Dynamo 腳本建牆／柱／梁」時啟動。",
-      "translated": true,
-      "source": "手動放置",
-      "sourceUrl": "",
-      "installedAt": "",
-      "license": "",
-      "notes": []
-    },
-    {
-      "name": "navisworks-model-not-visible",
-      "category": "kb",
-      "manual": false,
-      "anyProject": true,
-      "locations": [
-        "~/.claude/skills"
-      ],
-      "desc": "Navisworks 附加 NWC／NWD 後看不到模型、位置跑掉的排查流程：顯示、幾何、定位、座標框架，含 SB12／SB14 實案教訓。",
-      "when": "說「匯進 NWC 卻看不到」「模型找不到」「附加後位置不對」時啟動。",
-      "translated": true,
-      "source": "手動放置",
-      "sourceUrl": "",
-      "installedAt": "",
-      "license": "",
-      "notes": []
-    },
-    {
-      "name": "autocad-command-line-white-bar",
-      "category": "kb",
-      "manual": false,
-      "anyProject": true,
-      "locations": [
-        "~/.claude/skills"
-      ],
-      "desc": "AutoCAD 圖面中間出現拖不動的白條、或命令列不見時的修法：用 COMMANDLINE 叫出並拖回視窗底部固定。",
-      "when": "說「AutoCAD 中間有白條」「命令列不見」「拔外接螢幕後畫面怪怪的」時啟動。",
       "translated": true,
       "source": "手動放置",
       "sourceUrl": "",
