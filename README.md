@@ -43,7 +43,7 @@
 
 <!-- skills:start -->
 
-共 83 個（手動 1、自動 82），2026-12-01 同步。這一段由 `sync-skills.mjs` 產生，不要手動修改。
+共 84 個（手動 1、自動 83），2026-12-09 同步。這一段由 `sync-skills.mjs` 產生，不要手動修改。
 
 ### 開工前（4）
 
@@ -116,14 +116,15 @@
 |---|---|---|---|---|
 | `/archify` | 自動 | 任何專案 | 把需求、Mermaid 或程式碼做成可互動的架構、流程、序列、ERD 等 10 類圖表，輸出獨立 HTML；也能分析 repo 架構健康度。 | [tt-a1i/archify](https://github.com/tt-a1i/archify) |
 
-### 除錯與事後檢討（4）
+### 除錯與事後檢討（5）
 
 | 指令 | 觸發 | 範圍 | 用途 | 來源 |
 |---|---|---|---|---|
 | `/diagnosing-superpowers` | 自動 | 任何專案 | 分析 superpowers session 哪裡出錯，每項發現附上紀錄出處。 | 手動放置 |
 | `/systematic-debugging` | 自動 | 任何專案 | 遇到 bug 或測試失敗，先查出根因再修，沒查完不提修正。 | 手動放置 |
-| `/navisworks-model-not-visible` | 自動 | 任何專案 | Navisworks 附加或匯入 .nwc/.nwd/.nwf 後看不到模型、位置飄走的固定排查流程。 | 手動放置 |
 | `/autocad-command-line-white-bar` | 自動 | 任何專案 | AutoCAD（MEP 2027）圖面中間出現全寬白條、拖不動，或命令列不見了的固定排查與修法。 | 手動放置 |
+| `/revit-display-driver-error` | 自動 | 任何專案 | Revit 跳出「發生視訊驅動程式錯誤」後關閉的排查與修法：先查事件記錄找出是哪張顯示卡逾時，再指定高效能 GPU、更新 Intel 內顯驅動。 | 手動放置 |
+| `/navisworks-model-not-visible` | 自動 | 任何專案 | Navisworks 附加或匯入 .nwc/.nwd/.nwf 後看不到模型、位置飄走的固定排查流程。 | 手動放置 |
 
 ### 多代理協作與交接（4）
 
@@ -184,8 +185,8 @@
 | `/scada-basecom-evidence-audit` | 自動 | 任何專案 | 汐東／基隆 SCADA 文件盤點、證據分層與待確認事項查詢。 | 手動放置 |
 | `/scada-xdmrt-tk01` | 自動 | 任何專案 | 汐止東湖線 SCADA 送審文件查詢：主控台、設備規格、EMC、電纜光纖。 | 手動放置 |
 | `/bim-meeting-minutes` | 自動 | 任何專案 | 把 Whisper 逐字稿整理成 BIM／SCADA 會議紀錄（完整查核版與內部傳閱精簡版），含專有名詞修正、轉 PDF、同步到會議紀錄資料夾。 | 手動放置 |
-| `/scada-upload-register` | 自動 | 任何專案 | 依 SharePoint 截圖更新各站「上傳檔案登記表.xlsx」，含時間換算與版次小寫規則。 | 手動放置 |
 | `/meeting-minutes-template` | 自動 | 任何專案 | 從逐字稿產生會議紀錄 docx，一律套用 MINUTES_TEMPLATE 範本的樣式與多層級編號。 | 手動放置 |
 | `/xdmrt-pullbox-requirements` | 自動 | 任何專案 | 汐東捷運 SCADA 拉線箱規範查核：連續彎頭數、導線管尺寸、彎曲半徑、箱體材質與 IP、檢修空間、接地、標示，並可追溯原始 PDF 頁碼。 | 手動放置 |
+| `/scada-upload-register` | 自動 | 任何專案 | 依 SharePoint 截圖更新各站「上傳檔案登記表.xlsx」，含時間換算與版次小寫規則。 | 手動放置 |
 
 <!-- skills:end -->
