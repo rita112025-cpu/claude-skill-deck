@@ -17,6 +17,9 @@
     { "id": "setup2", "title": "環境與工具設置", "sub": "一次性把 repo 設定好：pre-commit、git 安全防護、Vercel 帳號、專案初始化。" },
     { "id": "video", "title": "影片與動畫製作", "sub": "用 HyperFrames、Remotion 做影片、簡報與動畫片頭，含素材、工具與現成區塊。" },
     { "id": "kb", "title": "專案知識庫", "sub": "把捷運／SCADA 專案文件整理成的查詢用知識庫，問到相關主題時才載入對應章節。" },
+    { "id": "sec", "title": "資安測試流程與回報", "sub": "漏洞賞金與紅隊演練的流程、偵察、驗證與報告。只用在有授權的目標。" },
+    { "id": "hunt", "title": "漏洞檢測", "sub": "依漏洞類型或網站框架分類的檢測方法。只用在有授權的目標。" },
+    { "id": "redteam", "title": "平台與專項資安測試", "sub": "手機 App、雲端身分、VPN、虛擬化與智慧合約的專項測試。只用在有授權的目標。" },
     { "id": "new", "title": "新安裝・待分類", "sub": "同步時新發現、deck.json 還沒幫它分類的 skill。說明直接取自 SKILL.md 原文。" }
   ],
   "skills": {
@@ -179,11 +182,6 @@
       "category": "personal",
       "desc": "針對一個計畫、決定或想法，連續不斷地追問下去，逼出盲點。",
       "when": "想要有人幫忙壓力測試自己的想法，或說出任何「grill」相關的觸發語時啟動。"
-    },
-    "grill-me": {
-      "category": "personal",
-      "desc": "用連續追問的方式訪談，把一個計畫或設計磨得更扎實。",
-      "when": "想把某個計畫或設計想清楚、經得起質疑時啟動。"
     },
     "grill-with-docs": {
       "category": "personal",
@@ -742,6 +740,456 @@
       "category": "build",
       "desc": "用 Higgsfield 生成場景與運鏡，做出捲動時鏡頭連續飛越的 3D 世界著陸頁。",
       "when": "想要「3D 世界」主視覺、捲動電影感或微縮場景著陸頁時啟動。會用 Monid／Higgsfield 付費生成影片，使用前先確認費用。"
+    },
+    "3d-construction-sequence": {
+      "category": "video",
+      "desc": "讓現有的 Three.js 建築或設備模型從結構線框逐步組裝成完成實體，可重播。",
+      "when": "想做 3D 建造過程、製作工序或分階段重建動畫時啟動。需要已有 Three.js 場景。"
+    },
+    "3d-survey-scan": {
+      "category": "video",
+      "desc": "在現有 Three.js 場景加上可重播的掃描光波，沿模型邊線掃過建築、地形或水面。",
+      "when": "想要青色掃描線、測量掃描效果時啟動。需要已有 Three.js 場景。"
+    },
+    "review-video-scenes": {
+      "category": "video",
+      "desc": "檢查影片剪輯、粗剪與教學片，找出贅詞、AI 味、不實宣稱、低解析度、畫面重疊等問題，列出附時間碼的修正清單。",
+      "when": "說「檢查影片」「看粗剪」「審分鏡」時啟動。修改既有場景前會先請你核准。"
+    },
+    "grill-me": {
+      "category": "sec",
+      "desc": "資安測試開工前的訪談：一次問一題，把範圍、目標、時間與停止條件問到完整，再產出 scope.md。",
+      "when": "測試開始前、範圍或目標還很模糊時啟動；也能用來把新 skill 的構想問清楚。"
+    },
+    "bb-methodology": {
+      "category": "sec",
+      "desc": "漏洞賞金的總流程：五階段工作法加上思考框架，依目前階段導向其他 skill。",
+      "when": "開始一次漏洞賞金作業、換目標，或卡住不知道下一步時啟動。"
+    },
+    "bug-bounty": {
+      "category": "sec",
+      "desc": "從偵察、範圍確認、漏洞測試、驗證到撰寫回報，引導整個漏洞賞金任務。",
+      "when": "進行漏洞賞金任務，或需要一般流程指引時啟動。"
+    },
+    "bb-local-toolkit": {
+      "category": "sec",
+      "desc": "完整漏洞賞金流程，另附本機工具、字典檔與 repo 的路徑。",
+      "when": "除了流程，還要查 SecLists、ffuf、dalfox 等工具放在本機哪裡時啟動。"
+    },
+    "redteam-mindset": {
+      "category": "sec",
+      "desc": "紅隊演練的操作紀律與心態修正，避免太早放棄或誤撤發現。",
+      "when": "紅隊演練開始時，或遇到防守嚴密的目標想停手時啟動。"
+    },
+    "osint-methodology": {
+      "category": "sec",
+      "desc": "規劃並執行授權範圍內的公開情報蒐集：資產擴展、身分對應、曝險分析與回報。",
+      "when": "要為授權的紅隊或外部攻擊面評估做 OSINT 時啟動。"
+    },
+    "offensive-osint": {
+      "category": "sec",
+      "desc": "外部偵察的實作工具箱：探測指令、字典檔、正規表示式與搜尋語法。",
+      "when": "授權偵察時需要具體指令或查詢語法時啟動。"
+    },
+    "web2-recon": {
+      "category": "sec",
+      "desc": "網站偵察流程：子網域列舉、存活主機、網址爬取、目錄探測、JS 分析與持續監控。",
+      "when": "開始偵察網站目標，或問資產盤點、子網域列舉時啟動。"
+    },
+    "recon-scope-triage": {
+      "category": "sec",
+      "desc": "測試前先判斷偵察結果的歸屬，把目標真正的資產和同名公司的雜訊分開。",
+      "when": "偵察結果混入大量同名或不相關資產時啟動。"
+    },
+    "supply-chain-attack-recon": {
+      "category": "sec",
+      "desc": "從外部辨識軟體供應鏈風險：相依套件混淆、套件搶名、CI/CD 與映像檔曝露。只做偵察與辨識。",
+      "when": "要評估目標的套件、GitHub Actions 或容器映像檔曝險時啟動。"
+    },
+    "security-arsenal": {
+      "category": "sec",
+      "desc": "各類漏洞的測試 payload、繞過對照表與字典檔速查。",
+      "when": "需要特定漏洞的 payload 或繞過技巧時啟動。"
+    },
+    "exploit-research": {
+      "category": "sec",
+      "desc": "把弱點掃描與 CVE 結果轉成有範圍限制、可運作的驗證，並排除誤報。",
+      "when": "手上有 Nessus／OpenVAS 結果、CVE 或公開 PoC 需要評估時啟動。"
+    },
+    "exploit-completion": {
+      "category": "sec",
+      "desc": "把單一漏洞驗證做到有證據為止：追完每個轉址、逐次比對回應與預期結果。",
+      "when": "找到漏洞也寫了 payload，但還沒確認是否成功時啟動。"
+    },
+    "triage-validation": {
+      "category": "sec",
+      "desc": "寫報告前用 7 個問題與提交前關卡檢查發現是否成立，附 CVSS 與嚴重度判斷。",
+      "when": "準備撰寫任何漏洞報告之前啟動。"
+    },
+    "evidence-hygiene": {
+      "category": "sec",
+      "desc": "漏洞證據的擷取與遮蔽規範：Cookie、個資與 HAR 檔要怎麼處理。",
+      "when": "截圖、錄製 PoC 或附上 HAR 檔之前啟動。"
+    },
+    "report-writing": {
+      "category": "sec",
+      "desc": "撰寫漏洞賞金報告：範本、標題與影響寫法、CVSS 3.1 評分與提交前清單。",
+      "when": "要寫 HackerOne、Bugcrowd、Intigriti 或 Immunefi 報告時啟動。"
+    },
+    "bugcrowd-reporting": {
+      "category": "sec",
+      "desc": "Bugcrowd 專用回報技巧：VRT 分類選擇、嚴重度調整說明與範圍爭議回覆。",
+      "when": "要提交到 Bugcrowd 時搭配 report-writing 使用。"
+    },
+    "redteam-report-template": {
+      "category": "sec",
+      "desc": "給客戶看的紅隊報告格式：觀察、說明、影響、建議與 PoC。",
+      "when": "紅隊演練要交付正式報告時啟動；不是給漏洞賞金平台用的。"
+    },
+    "regression-hunting": {
+      "category": "sec",
+      "desc": "重測舊目標時比對前後快照，只看新增或變動的部分。",
+      "when": "重測以前測過的目標、長期合作案，或問「和上次比有什麼變了」時啟動。"
+    },
+    "mid-engagement-ir-detection": {
+      "category": "sec",
+      "desc": "偵測演練期間客戶的修補、外部攻擊者活動與安全狀態變化，並整理成可交付的發現。",
+      "when": "進行主動測試，且目標行為中途改變時啟動。"
+    },
+    "apk-redteam-pipeline": {
+      "category": "redteam",
+      "desc": "Android APK 安全測試流程：取得 APK、反編譯、搜尋機密、列舉匯出元件與 Frida 動態分析。",
+      "when": "授權測試範圍包含 Android App 時啟動。"
+    },
+    "ios-redteam-pipeline": {
+      "category": "redteam",
+      "desc": "iOS App 安全測試流程：取得 IPA、靜態分析、機密擷取、憑證綁定與 URL scheme 檢查。",
+      "when": "授權測試範圍包含 iOS App 時啟動。"
+    },
+    "cloud-iam-deep": {
+      "category": "redteam",
+      "desc": "AWS、Azure、GCP 的 IAM 權限分析與外部攻擊路徑。",
+      "when": "授權測試中取得雲端憑證，或要分析雲端權限時啟動。"
+    },
+    "m365-entra-attack": {
+      "category": "redteam",
+      "desc": "Microsoft 365／Entra ID 的紅隊測試：帳號列舉、鎖定機制、條件式存取與登入流程。",
+      "when": "授權目標使用 Microsoft 365 或 Entra ID 時啟動。"
+    },
+    "okta-attack": {
+      "category": "redteam",
+      "desc": "以 Okta 為身分提供者的紅隊測試：租戶探查、驗證流程、MFA 與管理 API。",
+      "when": "授權目標使用 Okta 登入時啟動。"
+    },
+    "enterprise-vpn-attack": {
+      "category": "redteam",
+      "desc": "企業 SSL VPN 與遠端存取設備的版本辨識、CVE 對照與設定曝露檢查。",
+      "when": "授權目標有 Cisco、Fortinet、Citrix、Palo Alto、Ivanti 等 VPN 設備時啟動。"
+    },
+    "vmware-vcenter-attack": {
+      "category": "redteam",
+      "desc": "VMware vSphere／vCenter 的版本辨識、重大 CVE 與設定曝露檢查。",
+      "when": "授權目標有對外的 vCenter、ESXi 或相關 VMware 產品時啟動。"
+    },
+    "web3-audit": {
+      "category": "redteam",
+      "desc": "智慧合約安全稽核：10 類 DeFi 漏洞、搜尋模式與 Foundry PoC 範本。",
+      "when": "稽核 Solidity／Rust 合約，或評估 DeFi 目標是否值得投入時啟動。"
+    },
+    "meme-coin-audit": {
+      "category": "redteam",
+      "desc": "迷因幣與代幣安全稽核：貔貅盤、隱藏增發、流動性抽走與 Solana 代幣權限。",
+      "when": "要檢查代幣合約是否有捲款風險時啟動。"
+    },
+    "hunt-dispatch": {
+      "category": "hunt",
+      "desc": "/hunt 的載入器：辨識目標技術，載入對應的測試 skill 組合。",
+      "when": "由 /hunt 自動呼叫，不用自己執行。"
+    },
+    "hunt-api-misconfig": {
+      "category": "hunt",
+      "desc": "檢查 API 設定錯誤：大量賦值、原型污染、HTTP 方法竄改。",
+      "when": "測試 API 或帳號更新端點時啟動。"
+    },
+    "hunt-aspnet": {
+      "category": "hunt",
+      "desc": "檢查 ASP.NET 專屬問題：ViewState、machineKey、trace.axd 與錯誤頁洩漏。",
+      "when": "目標使用 ASP.NET Webforms、WCF 時啟動。"
+    },
+    "hunt-ato": {
+      "category": "hunt",
+      "desc": "檢查帳號接管的 9 種途徑與串連方式。",
+      "when": "測試重設密碼、變更 Email、OAuth 綁定等帳號流程時啟動。"
+    },
+    "hunt-auth-bypass": {
+      "category": "hunt",
+      "desc": "檢查登入驗證繞過，含 SAML、SSO 與 JWT 的公開案例。",
+      "when": "測試登入與單一登入機制時啟動。"
+    },
+    "hunt-brute-force": {
+      "category": "hunt",
+      "desc": "檢查速率限制缺失或過弱：登入、OTP、重設 token 與帳號列舉。",
+      "when": "測試登入、驗證碼或重設密碼端點時啟動。"
+    },
+    "hunt-business-logic": {
+      "category": "hunt",
+      "desc": "檢查商業邏輯漏洞：優惠券疊用、負數數量、價格竄改等。",
+      "when": "測試購物車、結帳、優惠或訂閱流程時啟動。"
+    },
+    "hunt-cache-poison": {
+      "category": "hunt",
+      "desc": "檢查網頁快取污染與快取欺騙。",
+      "when": "目標使用 CDN 或反向代理快取時啟動。"
+    },
+    "hunt-captcha-bypass": {
+      "category": "hunt",
+      "desc": "檢查 CAPTCHA 是否能被省略、重放或繞過，共 6 種模式。",
+      "when": "測試有 CAPTCHA 保護的表單時啟動。"
+    },
+    "hunt-cicd": {
+      "category": "hunt",
+      "desc": "檢查 CI/CD 漏洞：GitHub Actions 注入、自架 runner、OIDC、Jenkins 與 Terraform state。",
+      "when": "目標有公開的 GitHub／GitLab 組織或對外 CI 服務時啟動。"
+    },
+    "hunt-clickjacking": {
+      "category": "hunt",
+      "desc": "檢查點擊劫持，並在真實瀏覽器證明敏感操作可被內嵌觸發。",
+      "when": "測試登入、轉帳、帳號設定或授權確認頁時啟動。"
+    },
+    "hunt-cloud-misconfig": {
+      "category": "hunt",
+      "desc": "檢查雲端設定錯誤：公開儲存桶、Lambda、快照與外洩憑證。",
+      "when": "目標使用 AWS、GCP 或 Azure 時啟動。"
+    },
+    "hunt-cors": {
+      "category": "hunt",
+      "desc": "檢查 CORS 設定錯誤，並證明能跨來源讀到需登入的敏感資料。",
+      "when": "測試 API、SPA 或會回傳 CORS 標頭的網站時啟動。"
+    },
+    "hunt-csrf": {
+      "category": "hunt",
+      "desc": "檢查 CSRF，含 SameSite、GraphQL 與 OAuth state 等新型變化。",
+      "when": "測試會改變狀態的請求時啟動。"
+    },
+    "hunt-deserialization": {
+      "category": "hunt",
+      "desc": "檢查不安全的反序列化：Java、PHP、Python、.NET、Ruby。",
+      "when": "目標使用上述語言並接收序列化資料時啟動。"
+    },
+    "hunt-dom": {
+      "category": "hunt",
+      "desc": "檢查前端 DOM 漏洞：DOM Clobbering、postMessage、Service Worker、CSS 注入。",
+      "when": "測試前端 JavaScript 較重的網站時啟動。"
+    },
+    "hunt-exceptional-conditions": {
+      "category": "hunt",
+      "desc": "送出異常輸入，檢查系統是否錯誤放行或洩漏內部資訊。",
+      "when": "測試任何接受輸入的 API、表單或參數時啟動。"
+    },
+    "hunt-file-upload": {
+      "category": "hunt",
+      "desc": "檢查檔案上傳漏洞：副檔名與檔頭繞過、SVG／DOCX 內嵌攻擊、路徑穿越。",
+      "when": "目標有上傳功能時啟動。"
+    },
+    "hunt-fintech-graphql": {
+      "category": "hunt",
+      "desc": "檢查金融類 GraphQL：資金操作、帳本查詢越權、精度與重複扣付問題。",
+      "when": "目標是使用 GraphQL 的金融服務時啟動。"
+    },
+    "hunt-forgot-password": {
+      "category": "hunt",
+      "desc": "檢查忘記密碼與帳號救援流程的 5 種缺陷。",
+      "when": "測試重設密碼功能時啟動。"
+    },
+    "hunt-graphql": {
+      "category": "hunt",
+      "desc": "檢查 GraphQL 越權、SSRF、批次查詢與欄位層級授權缺失。",
+      "when": "目標有 GraphQL 端點時啟動。"
+    },
+    "hunt-grpc": {
+      "category": "hunt",
+      "desc": "檢查 gRPC：反射列舉、缺少驗證、明文傳輸與轉碼注入。",
+      "when": "目標開放 gRPC 服務時啟動。"
+    },
+    "hunt-host-header": {
+      "category": "hunt",
+      "desc": "檢查 Host 標頭注入：重設密碼連結污染、快取污染與路由型 SSRF。",
+      "when": "測試重設密碼信、反向代理或多網域網站時啟動。"
+    },
+    "hunt-html-injection": {
+      "category": "hunt",
+      "desc": "檢查 HTML 注入：可插入標籤但不一定能執行 JavaScript。",
+      "when": "測試搜尋結果、個人資料、留言等顯示文字的地方時啟動。"
+    },
+    "hunt-http-smuggling": {
+      "category": "hunt",
+      "desc": "檢查 HTTP 請求走私：CL.TE、TE.CL 與 HTTP/2 降級。",
+      "when": "目標前端代理與後端伺服器分開時啟動。"
+    },
+    "hunt-idor": {
+      "category": "hunt",
+      "desc": "檢查 IDOR：改動物件 ID 就能存取他人資料，整理自 39 份公開報告。",
+      "when": "請求中帶有使用者、訂單或文件 ID 時啟動。"
+    },
+    "hunt-jwt-crypto": {
+      "category": "hunt",
+      "desc": "檢查 JWT 簽章缺陷：alg:none、金鑰混淆與 kid／jku 注入。",
+      "when": "目標用 JWT 做身分驗證時啟動。"
+    },
+    "hunt-k8s": {
+      "category": "hunt",
+      "desc": "檢查 Kubernetes 與 Docker：匿名存取、kubelet、etcd、RBAC 與容器逃逸。",
+      "when": "目標有對外的 K8s 或 Docker 服務時啟動。"
+    },
+    "hunt-laravel": {
+      "category": "hunt",
+      "desc": "檢查 Laravel 專屬問題：除錯模式、Telescope、Ignition 與 .env 外洩。",
+      "when": "目標使用 Laravel 時啟動。"
+    },
+    "hunt-ldap": {
+      "category": "hunt",
+      "desc": "檢查 LDAP 與 XPath 注入。",
+      "when": "目標使用 LDAP／AD 驗證或 XML 資料庫時啟動。"
+    },
+    "hunt-lfi": {
+      "category": "hunt",
+      "desc": "檢查本機／遠端檔案引入與路徑穿越。",
+      "when": "參數帶有檔名、路徑或範本名稱時啟動。"
+    },
+    "hunt-llm-ai": {
+      "category": "hunt",
+      "desc": "檢查 LLM／AI 功能：提示注入、間接注入、工具濫用與資料外洩。",
+      "when": "目標有聊天機器人、AI 助理或 agent 功能時啟動。"
+    },
+    "hunt-mfa-bypass": {
+      "category": "hunt",
+      "desc": "檢查 MFA／2FA 繞過的 7 種模式。",
+      "when": "目標有兩步驟驗證時啟動。"
+    },
+    "hunt-misc": {
+      "category": "hunt",
+      "desc": "其他不屬於特定類別的漏洞，整理自公開報告。",
+      "when": "找不到對應的專門 skill 時啟動。"
+    },
+    "hunt-nextjs": {
+      "category": "hunt",
+      "desc": "檢查 Next.js 專屬問題：Server Actions、Middleware 繞過、圖片最佳化 SSRF。",
+      "when": "目標使用 Next.js 或 React SSR 框架時啟動。"
+    },
+    "hunt-nodejs": {
+      "category": "hunt",
+      "desc": "檢查 Node.js 專屬問題：原型污染、指令注入、範本引擎與路徑穿越。",
+      "when": "目標使用 Express、Fastify、NestJS、Koa 時啟動。"
+    },
+    "hunt-nosqli": {
+      "category": "hunt",
+      "desc": "檢查 NoSQL 注入：MongoDB、CouchDB、Redis。",
+      "when": "目標使用 NoSQL 資料庫或出現相關錯誤訊息時啟動。"
+    },
+    "hunt-ntlm-info": {
+      "category": "hunt",
+      "desc": "檢查 NTLM 驗證回應是否洩漏內部網域與主機名稱。",
+      "when": "對外的 IIS、SharePoint、Exchange 回應 NTLM／Negotiate 標頭時啟動。"
+    },
+    "hunt-oauth": {
+      "category": "hunt",
+      "desc": "檢查 OAuth 漏洞，整理自 22 份公開報告。",
+      "when": "目標有第三方登入或 OAuth 授權時啟動。"
+    },
+    "hunt-open-redirect": {
+      "category": "hunt",
+      "desc": "檢查開放式轉址，以及串連 OAuth token 竊取的影響。",
+      "when": "網址參數會決定轉址目的地時啟動。"
+    },
+    "hunt-race-condition": {
+      "category": "hunt",
+      "desc": "檢查競態條件：重複兌換、重複扣款與 OTP 驗證競爭。",
+      "when": "測試只能執行一次的操作（優惠券、禮物卡、提款）時啟動。"
+    },
+    "hunt-rag-vector": {
+      "category": "hunt",
+      "desc": "檢查 RAG 向量資料庫：語料污染、跨租戶查詢與來源資料外洩。",
+      "when": "目標有 RAG 或向量搜尋功能時啟動。"
+    },
+    "hunt-rce": {
+      "category": "hunt",
+      "desc": "檢查遠端程式碼執行，整理自 87 份公開報告。",
+      "when": "懷疑輸入可能進到指令、程式碼或外部元件執行時啟動。"
+    },
+    "hunt-saml": {
+      "category": "hunt",
+      "desc": "檢查 SAML／SSO：簽章包裝、簽章移除、NameID 註解注入等。",
+      "when": "目標使用 SAML 單一登入時啟動。"
+    },
+    "hunt-session": {
+      "category": "hunt",
+      "desc": "檢查 session 管理：固定攻擊、登出後未失效、Cookie 屬性與 refresh token。",
+      "when": "測試登入、登出與變更密碼後的 session 行為時啟動。"
+    },
+    "hunt-shadow-api": {
+      "category": "hunt",
+      "desc": "找出舊版、未記錄或遺忘的 API，並比對新舊版本的防護差異。",
+      "when": "目標 API 有多個版本或公開的 OpenAPI 規格時啟動。"
+    },
+    "hunt-sharepoint": {
+      "category": "hunt",
+      "desc": "檢查自架 SharePoint Server：版本洩漏、舊版登入端點與已知 CVE。",
+      "when": "目標有自架 SharePoint 時啟動。"
+    },
+    "hunt-source-leak": {
+      "category": "hunt",
+      "desc": "檢查原始碼與建置產物外洩：source map、.git、.env、Swagger 與 JS 內的機密。",
+      "when": "每次偵察一開始就先跑。"
+    },
+    "hunt-spa-api": {
+      "category": "hunt",
+      "desc": "從 SPA 的公開 JS 找出後端 API，再檢查是否缺少授權。",
+      "when": "目標是單頁應用程式時啟動。"
+    },
+    "hunt-springboot": {
+      "category": "hunt",
+      "desc": "檢查 Spring Boot 專屬問題：Actuator、SpEL、H2 console、Spring4Shell。",
+      "when": "目標使用 Spring Boot 時啟動。"
+    },
+    "hunt-sqli": {
+      "category": "hunt",
+      "desc": "檢查 SQL 注入，含 ORM、二階注入與時間盲注，整理自 29 份公開報告。",
+      "when": "輸入可能進到資料庫查詢時啟動。"
+    },
+    "hunt-ssrf": {
+      "category": "hunt",
+      "desc": "檢查 SSRF，含雲端 metadata、DNS rebinding 等案例，整理自 34 份公開報告。",
+      "when": "目標會依使用者提供的網址發出請求時啟動。"
+    },
+    "hunt-ssti": {
+      "category": "hunt",
+      "desc": "檢查伺服器端範本注入：Jinja2、Twig、Freemarker、ERB 等。",
+      "when": "使用者輸入可能被範本引擎算繪時啟動。"
+    },
+    "hunt-subdomain": {
+      "category": "hunt",
+      "desc": "檢查子網域接管，含 Azure、Zendesk、Vercel、Fastly、S3 等服務特徵。",
+      "when": "偵察發現指向已停用服務的 CNAME 時啟動。"
+    },
+    "hunt-tls-network": {
+      "category": "hunt",
+      "desc": "檢查 TLS、DNS 與郵件網域設定：HSTS、憑證、SPF／DKIM／DMARC、AXFR。",
+      "when": "檢查網域與傳輸層設定時啟動。"
+    },
+    "hunt-websocket": {
+      "category": "hunt",
+      "desc": "檢查 WebSocket：跨站劫持、Origin 驗證、訊息層授權。",
+      "when": "目標有 ws／wss、socket.io 或 SignalR 即時功能時啟動。"
+    },
+    "hunt-xss": {
+      "category": "hunt",
+      "desc": "檢查 XSS，整理自 29 份公開報告。",
+      "when": "使用者輸入會顯示在頁面上，且可能執行 JavaScript 時啟動。"
+    },
+    "hunt-xxe": {
+      "category": "hunt",
+      "desc": "檢查 XXE，含 SVG、Office 文件、SOAP、SAML 與盲測。",
+      "when": "目標會解析 XML 或含 XML 的檔案時啟動。"
     }
   }
 }

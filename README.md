@@ -43,7 +43,7 @@
 
 <!-- skills:start -->
 
-共 84 個（手動 1、自動 83），2026-12-09 同步。這一段由 `sync-skills.mjs` 產生，不要手動修改。
+共 174 個（手動 1、自動 173），2026-12-22 同步。這一段由 `sync-skills.mjs` 產生，不要手動修改。
 
 ### 開工前（4）
 
@@ -142,7 +142,7 @@
 | `/diagram-design` | 自動 | 任何專案 | 做品牌風格的圖表：架構圖、流程圖、時序圖、ER、時間軸、泳道、甘特、桑基、圖表等，輸出 HTML／SVG／PNG。 | 手動放置 |
 | `/brand` | 自動 | 任何專案 | 品牌聲調、視覺識別、訊息架構與素材管理，確保品牌一致性。 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 
-### 影片與動畫製作（30）
+### 影片與動畫製作（33）
 
 | 指令 | 觸發 | 範圍 | 用途 | 來源 |
 |---|---|---|---|---|
@@ -176,6 +176,9 @@
 | `/remotion-upgrade` | 自動 | 任何專案 | 升級 Remotion 與相關套件。 | 手動放置 |
 | `/slides` | 自動 | 任何專案 | 用 Chart.js 與 design token 做策略型 HTML 簡報，含文案公式與簡報結構建議。 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 | `/frontend-slides` | 自動 | 任何專案 | 從零或由 PPT／PPTX 轉換，做出動畫豐富的單一 HTML 簡報，用視覺探索幫你選風格。 | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) |
+| `/3d-construction-sequence` | 自動 | 任何專案 | 讓現有的 Three.js 建築或設備模型從結構線框逐步組裝成完成實體，可重播。 | 手動放置 |
+| `/3d-survey-scan` | 自動 | 任何專案 | 在現有 Three.js 場景加上可重播的掃描光波，沿模型邊線掃過建築、地形或水面。 | 手動放置 |
+| `/review-video-scenes` | 自動 | 任何專案 | 檢查影片剪輯、粗剪與教學片，找出贅詞、AI 味、不實宣稱、低解析度、畫面重疊等問題，列出附時間碼的修正清單。 | 手動放置 |
 
 ### 專案知識庫（7）
 
@@ -188,5 +191,107 @@
 | `/meeting-minutes-template` | 自動 | 任何專案 | 從逐字稿產生會議紀錄 docx，一律套用 MINUTES_TEMPLATE 範本的樣式與多層級編號。 | 手動放置 |
 | `/xdmrt-pullbox-requirements` | 自動 | 任何專案 | 汐東捷運 SCADA 拉線箱規範查核：連續彎頭數、導線管尺寸、彎曲半徑、箱體材質與 IP、檢修空間、接地、標示，並可追溯原始 PDF 頁碼。 | 手動放置 |
 | `/scada-upload-register` | 自動 | 任何專案 | 依 SharePoint 截圖更新各站「上傳檔案登記表.xlsx」，含時間換算與版次小寫規則。 | 手動放置 |
+
+### 資安測試流程與回報（20）
+
+| 指令 | 觸發 | 範圍 | 用途 | 來源 |
+|---|---|---|---|---|
+| `/grill-me` | 自動 | 任何專案 | 資安測試開工前的訪談：一次問一題，把範圍、目標、時間與停止條件問到完整，再產出 scope.md。 | 手動放置 |
+| `/bb-methodology` | 自動 | 任何專案 | 漏洞賞金的總流程：五階段工作法加上思考框架，依目前階段導向其他 skill。 | 手動放置 |
+| `/bug-bounty` | 自動 | 任何專案 | 從偵察、範圍確認、漏洞測試、驗證到撰寫回報，引導整個漏洞賞金任務。 | 手動放置 |
+| `/bb-local-toolkit` | 自動 | 任何專案 | 完整漏洞賞金流程，另附本機工具、字典檔與 repo 的路徑。 | 手動放置 |
+| `/redteam-mindset` | 自動 | 任何專案 | 紅隊演練的操作紀律與心態修正，避免太早放棄或誤撤發現。 | 手動放置 |
+| `/osint-methodology` | 自動 | 任何專案 | 規劃並執行授權範圍內的公開情報蒐集：資產擴展、身分對應、曝險分析與回報。 | 手動放置 |
+| `/offensive-osint` | 自動 | 任何專案 | 外部偵察的實作工具箱：探測指令、字典檔、正規表示式與搜尋語法。 | 手動放置 |
+| `/web2-recon` | 自動 | 任何專案 | 網站偵察流程：子網域列舉、存活主機、網址爬取、目錄探測、JS 分析與持續監控。 | 手動放置 |
+| `/recon-scope-triage` | 自動 | 任何專案 | 測試前先判斷偵察結果的歸屬，把目標真正的資產和同名公司的雜訊分開。 | 手動放置 |
+| `/supply-chain-attack-recon` | 自動 | 任何專案 | 從外部辨識軟體供應鏈風險：相依套件混淆、套件搶名、CI/CD 與映像檔曝露。只做偵察與辨識。 | 手動放置 |
+| `/security-arsenal` | 自動 | 任何專案 | 各類漏洞的測試 payload、繞過對照表與字典檔速查。 | 手動放置 |
+| `/exploit-research` | 自動 | 任何專案 | 把弱點掃描與 CVE 結果轉成有範圍限制、可運作的驗證，並排除誤報。 | 手動放置 |
+| `/exploit-completion` | 自動 | 任何專案 | 把單一漏洞驗證做到有證據為止：追完每個轉址、逐次比對回應與預期結果。 | 手動放置 |
+| `/triage-validation` | 自動 | 任何專案 | 寫報告前用 7 個問題與提交前關卡檢查發現是否成立，附 CVSS 與嚴重度判斷。 | 手動放置 |
+| `/evidence-hygiene` | 自動 | 任何專案 | 漏洞證據的擷取與遮蔽規範：Cookie、個資與 HAR 檔要怎麼處理。 | 手動放置 |
+| `/report-writing` | 自動 | 任何專案 | 撰寫漏洞賞金報告：範本、標題與影響寫法、CVSS 3.1 評分與提交前清單。 | 手動放置 |
+| `/bugcrowd-reporting` | 自動 | 任何專案 | Bugcrowd 專用回報技巧：VRT 分類選擇、嚴重度調整說明與範圍爭議回覆。 | 手動放置 |
+| `/redteam-report-template` | 自動 | 任何專案 | 給客戶看的紅隊報告格式：觀察、說明、影響、建議與 PoC。 | 手動放置 |
+| `/regression-hunting` | 自動 | 任何專案 | 重測舊目標時比對前後快照，只看新增或變動的部分。 | 手動放置 |
+| `/mid-engagement-ir-detection` | 自動 | 任何專案 | 偵測演練期間客戶的修補、外部攻擊者活動與安全狀態變化，並整理成可交付的發現。 | 手動放置 |
+
+### 漏洞檢測（58）
+
+| 指令 | 觸發 | 範圍 | 用途 | 來源 |
+|---|---|---|---|---|
+| `/hunt-dispatch` | 自動 | 任何專案 | /hunt 的載入器：辨識目標技術，載入對應的測試 skill 組合。 | 手動放置 |
+| `/hunt-api-misconfig` | 自動 | 任何專案 | 檢查 API 設定錯誤：大量賦值、原型污染、HTTP 方法竄改。 | 手動放置 |
+| `/hunt-aspnet` | 自動 | 任何專案 | 檢查 ASP.NET 專屬問題：ViewState、machineKey、trace.axd 與錯誤頁洩漏。 | 手動放置 |
+| `/hunt-ato` | 自動 | 任何專案 | 檢查帳號接管的 9 種途徑與串連方式。 | 手動放置 |
+| `/hunt-auth-bypass` | 自動 | 任何專案 | 檢查登入驗證繞過，含 SAML、SSO 與 JWT 的公開案例。 | 手動放置 |
+| `/hunt-brute-force` | 自動 | 任何專案 | 檢查速率限制缺失或過弱：登入、OTP、重設 token 與帳號列舉。 | 手動放置 |
+| `/hunt-business-logic` | 自動 | 任何專案 | 檢查商業邏輯漏洞：優惠券疊用、負數數量、價格竄改等。 | 手動放置 |
+| `/hunt-cache-poison` | 自動 | 任何專案 | 檢查網頁快取污染與快取欺騙。 | 手動放置 |
+| `/hunt-captcha-bypass` | 自動 | 任何專案 | 檢查 CAPTCHA 是否能被省略、重放或繞過，共 6 種模式。 | 手動放置 |
+| `/hunt-cicd` | 自動 | 任何專案 | 檢查 CI/CD 漏洞：GitHub Actions 注入、自架 runner、OIDC、Jenkins 與 Terraform state。 | 手動放置 |
+| `/hunt-clickjacking` | 自動 | 任何專案 | 檢查點擊劫持，並在真實瀏覽器證明敏感操作可被內嵌觸發。 | 手動放置 |
+| `/hunt-cloud-misconfig` | 自動 | 任何專案 | 檢查雲端設定錯誤：公開儲存桶、Lambda、快照與外洩憑證。 | 手動放置 |
+| `/hunt-cors` | 自動 | 任何專案 | 檢查 CORS 設定錯誤，並證明能跨來源讀到需登入的敏感資料。 | 手動放置 |
+| `/hunt-csrf` | 自動 | 任何專案 | 檢查 CSRF，含 SameSite、GraphQL 與 OAuth state 等新型變化。 | 手動放置 |
+| `/hunt-deserialization` | 自動 | 任何專案 | 檢查不安全的反序列化：Java、PHP、Python、.NET、Ruby。 | 手動放置 |
+| `/hunt-dom` | 自動 | 任何專案 | 檢查前端 DOM 漏洞：DOM Clobbering、postMessage、Service Worker、CSS 注入。 | 手動放置 |
+| `/hunt-exceptional-conditions` | 自動 | 任何專案 | 送出異常輸入，檢查系統是否錯誤放行或洩漏內部資訊。 | 手動放置 |
+| `/hunt-file-upload` | 自動 | 任何專案 | 檢查檔案上傳漏洞：副檔名與檔頭繞過、SVG／DOCX 內嵌攻擊、路徑穿越。 | 手動放置 |
+| `/hunt-fintech-graphql` | 自動 | 任何專案 | 檢查金融類 GraphQL：資金操作、帳本查詢越權、精度與重複扣付問題。 | 手動放置 |
+| `/hunt-forgot-password` | 自動 | 任何專案 | 檢查忘記密碼與帳號救援流程的 5 種缺陷。 | 手動放置 |
+| `/hunt-graphql` | 自動 | 任何專案 | 檢查 GraphQL 越權、SSRF、批次查詢與欄位層級授權缺失。 | 手動放置 |
+| `/hunt-grpc` | 自動 | 任何專案 | 檢查 gRPC：反射列舉、缺少驗證、明文傳輸與轉碼注入。 | 手動放置 |
+| `/hunt-host-header` | 自動 | 任何專案 | 檢查 Host 標頭注入：重設密碼連結污染、快取污染與路由型 SSRF。 | 手動放置 |
+| `/hunt-html-injection` | 自動 | 任何專案 | 檢查 HTML 注入：可插入標籤但不一定能執行 JavaScript。 | 手動放置 |
+| `/hunt-http-smuggling` | 自動 | 任何專案 | 檢查 HTTP 請求走私：CL.TE、TE.CL 與 HTTP/2 降級。 | 手動放置 |
+| `/hunt-idor` | 自動 | 任何專案 | 檢查 IDOR：改動物件 ID 就能存取他人資料，整理自 39 份公開報告。 | 手動放置 |
+| `/hunt-jwt-crypto` | 自動 | 任何專案 | 檢查 JWT 簽章缺陷：alg:none、金鑰混淆與 kid／jku 注入。 | 手動放置 |
+| `/hunt-k8s` | 自動 | 任何專案 | 檢查 Kubernetes 與 Docker：匿名存取、kubelet、etcd、RBAC 與容器逃逸。 | 手動放置 |
+| `/hunt-laravel` | 自動 | 任何專案 | 檢查 Laravel 專屬問題：除錯模式、Telescope、Ignition 與 .env 外洩。 | 手動放置 |
+| `/hunt-ldap` | 自動 | 任何專案 | 檢查 LDAP 與 XPath 注入。 | 手動放置 |
+| `/hunt-lfi` | 自動 | 任何專案 | 檢查本機／遠端檔案引入與路徑穿越。 | 手動放置 |
+| `/hunt-llm-ai` | 自動 | 任何專案 | 檢查 LLM／AI 功能：提示注入、間接注入、工具濫用與資料外洩。 | 手動放置 |
+| `/hunt-mfa-bypass` | 自動 | 任何專案 | 檢查 MFA／2FA 繞過的 7 種模式。 | 手動放置 |
+| `/hunt-misc` | 自動 | 任何專案 | 其他不屬於特定類別的漏洞，整理自公開報告。 | 手動放置 |
+| `/hunt-nextjs` | 自動 | 任何專案 | 檢查 Next.js 專屬問題：Server Actions、Middleware 繞過、圖片最佳化 SSRF。 | 手動放置 |
+| `/hunt-nodejs` | 自動 | 任何專案 | 檢查 Node.js 專屬問題：原型污染、指令注入、範本引擎與路徑穿越。 | 手動放置 |
+| `/hunt-nosqli` | 自動 | 任何專案 | 檢查 NoSQL 注入：MongoDB、CouchDB、Redis。 | 手動放置 |
+| `/hunt-ntlm-info` | 自動 | 任何專案 | 檢查 NTLM 驗證回應是否洩漏內部網域與主機名稱。 | 手動放置 |
+| `/hunt-oauth` | 自動 | 任何專案 | 檢查 OAuth 漏洞，整理自 22 份公開報告。 | 手動放置 |
+| `/hunt-open-redirect` | 自動 | 任何專案 | 檢查開放式轉址，以及串連 OAuth token 竊取的影響。 | 手動放置 |
+| `/hunt-race-condition` | 自動 | 任何專案 | 檢查競態條件：重複兌換、重複扣款與 OTP 驗證競爭。 | 手動放置 |
+| `/hunt-rag-vector` | 自動 | 任何專案 | 檢查 RAG 向量資料庫：語料污染、跨租戶查詢與來源資料外洩。 | 手動放置 |
+| `/hunt-rce` | 自動 | 任何專案 | 檢查遠端程式碼執行，整理自 87 份公開報告。 | 手動放置 |
+| `/hunt-saml` | 自動 | 任何專案 | 檢查 SAML／SSO：簽章包裝、簽章移除、NameID 註解注入等。 | 手動放置 |
+| `/hunt-session` | 自動 | 任何專案 | 檢查 session 管理：固定攻擊、登出後未失效、Cookie 屬性與 refresh token。 | 手動放置 |
+| `/hunt-shadow-api` | 自動 | 任何專案 | 找出舊版、未記錄或遺忘的 API，並比對新舊版本的防護差異。 | 手動放置 |
+| `/hunt-sharepoint` | 自動 | 任何專案 | 檢查自架 SharePoint Server：版本洩漏、舊版登入端點與已知 CVE。 | 手動放置 |
+| `/hunt-source-leak` | 自動 | 任何專案 | 檢查原始碼與建置產物外洩：source map、.git、.env、Swagger 與 JS 內的機密。 | 手動放置 |
+| `/hunt-spa-api` | 自動 | 任何專案 | 從 SPA 的公開 JS 找出後端 API，再檢查是否缺少授權。 | 手動放置 |
+| `/hunt-springboot` | 自動 | 任何專案 | 檢查 Spring Boot 專屬問題：Actuator、SpEL、H2 console、Spring4Shell。 | 手動放置 |
+| `/hunt-sqli` | 自動 | 任何專案 | 檢查 SQL 注入，含 ORM、二階注入與時間盲注，整理自 29 份公開報告。 | 手動放置 |
+| `/hunt-ssrf` | 自動 | 任何專案 | 檢查 SSRF，含雲端 metadata、DNS rebinding 等案例，整理自 34 份公開報告。 | 手動放置 |
+| `/hunt-ssti` | 自動 | 任何專案 | 檢查伺服器端範本注入：Jinja2、Twig、Freemarker、ERB 等。 | 手動放置 |
+| `/hunt-subdomain` | 自動 | 任何專案 | 檢查子網域接管，含 Azure、Zendesk、Vercel、Fastly、S3 等服務特徵。 | 手動放置 |
+| `/hunt-tls-network` | 自動 | 任何專案 | 檢查 TLS、DNS 與郵件網域設定：HSTS、憑證、SPF／DKIM／DMARC、AXFR。 | 手動放置 |
+| `/hunt-websocket` | 自動 | 任何專案 | 檢查 WebSocket：跨站劫持、Origin 驗證、訊息層授權。 | 手動放置 |
+| `/hunt-xss` | 自動 | 任何專案 | 檢查 XSS，整理自 29 份公開報告。 | 手動放置 |
+| `/hunt-xxe` | 自動 | 任何專案 | 檢查 XXE，含 SVG、Office 文件、SOAP、SAML 與盲測。 | 手動放置 |
+
+### 平台與專項資安測試（9）
+
+| 指令 | 觸發 | 範圍 | 用途 | 來源 |
+|---|---|---|---|---|
+| `/apk-redteam-pipeline` | 自動 | 任何專案 | Android APK 安全測試流程：取得 APK、反編譯、搜尋機密、列舉匯出元件與 Frida 動態分析。 | 手動放置 |
+| `/ios-redteam-pipeline` | 自動 | 任何專案 | iOS App 安全測試流程：取得 IPA、靜態分析、機密擷取、憑證綁定與 URL scheme 檢查。 | 手動放置 |
+| `/cloud-iam-deep` | 自動 | 任何專案 | AWS、Azure、GCP 的 IAM 權限分析與外部攻擊路徑。 | 手動放置 |
+| `/m365-entra-attack` | 自動 | 任何專案 | Microsoft 365／Entra ID 的紅隊測試：帳號列舉、鎖定機制、條件式存取與登入流程。 | 手動放置 |
+| `/okta-attack` | 自動 | 任何專案 | 以 Okta 為身分提供者的紅隊測試：租戶探查、驗證流程、MFA 與管理 API。 | 手動放置 |
+| `/enterprise-vpn-attack` | 自動 | 任何專案 | 企業 SSL VPN 與遠端存取設備的版本辨識、CVE 對照與設定曝露檢查。 | 手動放置 |
+| `/vmware-vcenter-attack` | 自動 | 任何專案 | VMware vSphere／vCenter 的版本辨識、重大 CVE 與設定曝露檢查。 | 手動放置 |
+| `/web3-audit` | 自動 | 任何專案 | 智慧合約安全稽核：10 類 DeFi 漏洞、搜尋模式與 Foundry PoC 範本。 | 手動放置 |
+| `/meme-coin-audit` | 自動 | 任何專案 | 迷因幣與代幣安全稽核：貔貅盤、隱藏增發、流動性抽走與 Solana 代幣權限。 | 手動放置 |
 
 <!-- skills:end -->
