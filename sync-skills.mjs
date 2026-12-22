@@ -10,6 +10,7 @@
 //   1. ~/.claude/skills                                  任何專案都能用
 //   2. deck.json 的 projectRoots 底下各專案的 .claude/skills  只限該專案
 //   3. ~/.claude/plugins/installed_plugins.json 列出的外掛    用 /plugin install 裝的
+// 不想公開的 skill 寫在 ~/.claude/skill-deck.private.json 的 exclude（放在 repo 外，名單才不會跟著公開）。
 // 分類與中文說明寫在 deck.json；沒寫的 skill 會歸到 new，說明取自 SKILL.md。
 
 import { createHash } from "node:crypto";
@@ -24,6 +25,7 @@ const HOOK = process.argv.includes("--hook");
 const CHECK = HOOK || process.argv.includes("--check");
 const DATA_FILE = join(ROOT, "skills-data.js");
 const README_FILE = join(ROOT, "README.md");
+const PRIVATE_FILE = join(HOME, ".claude", "skill-deck.private.json");
 const MARK_START = "<!-- skills:start -->";
 const MARK_END = "<!-- skills:end -->";
 const NEW_CATEGORY = { id: "new", title: "新安裝・待分類", sub: "同步時新發現、deck.json 還沒幫它分類的 skill。" };
@@ -40,6 +42,7 @@ if (HOOK) {
 
 const deck = readJson(join(ROOT, "deck.json"));
 const overrides = deck.skills ?? {};
+const isExcluded = readExclusions();
 const categories = deck.categories?.some(c => c.id === "new")
   ? deck.categories
   : [...(deck.categories ?? []), NEW_CATEGORY];
@@ -53,6 +56,23 @@ function readJson(file) {
 
 function readJsonIfExists(file) {
   try { return readJson(file); } catch { return null; }
+}
+
+// 檔案不存在代表沒有要排除的；格式錯誤就中止，避免把不想公開的 skill 寫進網站
+function readExclusions() {
+  if (!existsSync(PRIVATE_FILE)) return () => false;
+  let patterns;
+  try {
+    patterns = readJson(PRIVATE_FILE).exclude;
+  } catch (err) {
+    throw new Error(`無法讀取 ${hideHome(PRIVATE_FILE)}：${err.message}`);
+  }
+  if (!Array.isArray(patterns) || !patterns.every(p => typeof p === "string")) {
+    throw new Error(`${hideHome(PRIVATE_FILE)} 的 exclude 必須是字串陣列`);
+  }
+  const regexes = patterns.map(p =>
+    new RegExp(`^${p.split("*").map(s => s.replace(/[.+?^${}()|[\]\\]/g, "\\$&")).join(".*")}$`));
+  return name => regexes.some(r => r.test(name));
 }
 
 function isDir(p) {
@@ -177,10 +197,15 @@ function sourceOf(entry) {
 
 const found = [];
 const seen = new Set();
+let excludedCount = 0;
 function add(entry) {
   const key = resolve(entry.dir).toLowerCase();
   if (seen.has(key)) return;
   seen.add(key);
+  if (isExcluded(entry.name)) {
+    excludedCount++;
+    return;
+  }
   found.push(entry);
 }
 
@@ -326,6 +351,7 @@ const manualCount = skills.filter(s => s.manual).length;
 
 if (!HOOK) {
   console.log(`本機共 ${skills.length} 個 skill（手動 ${manualCount}、自動 ${skills.length - manualCount}）`);
+  if (excludedCount) console.log(`依 ${hideHome(PRIVATE_FILE)} 排除 ${excludedCount} 個，不會公開`);
   if (added.length) console.log(`新增：${added.join("、")}`);
   if (removed.length) console.log(`移除：${removed.join("、")}`);
   if (changed.length) console.log(`有變動：${changed.join("、")}`);
