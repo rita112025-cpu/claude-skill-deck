@@ -29,6 +29,16 @@
 
 專案放在別的磁碟或資料夾，就把路徑加進 `deck.json` 的 `projectRoots`。路徑可以用 `*`，例如 `C:/work/*`。
 
+## 排除不想公開的 skill
+
+在 `~/.claude/skill-deck.private.json` 列出名稱，可以用 `*`：
+
+```json
+{ "exclude": ["my-private-skill", "internal-*"] }
+```
+
+符合的 skill 不會出現在網站、README 清單，`--check` 和 hook 也不會列出名稱。這個檔案刻意放在 repo 外面，名單才不會跟著公開；換電腦時要自己帶過去。被排除的 skill 也不要寫進 `deck.json`。檔案格式錯誤時腳本會中止，不會寫檔。
+
 ## 檔案
 
 | 檔案 | 用途 |
@@ -43,7 +53,7 @@
 
 <!-- skills:start -->
 
-共 84 個（手動 1、自動 83），2026-12-09 同步。這一段由 `sync-skills.mjs` 產生，不要手動修改。
+共 87 個（手動 1、自動 86），2026-12-22 同步。這一段由 `sync-skills.mjs` 產生，不要手動修改。
 
 ### 開工前（4）
 
@@ -142,7 +152,7 @@
 | `/diagram-design` | 自動 | 任何專案 | 做品牌風格的圖表：架構圖、流程圖、時序圖、ER、時間軸、泳道、甘特、桑基、圖表等，輸出 HTML／SVG／PNG。 | 手動放置 |
 | `/brand` | 自動 | 任何專案 | 品牌聲調、視覺識別、訊息架構與素材管理，確保品牌一致性。 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 
-### 影片與動畫製作（30）
+### 影片與動畫製作（33）
 
 | 指令 | 觸發 | 範圍 | 用途 | 來源 |
 |---|---|---|---|---|
@@ -176,6 +186,9 @@
 | `/remotion-upgrade` | 自動 | 任何專案 | 升級 Remotion 與相關套件。 | 手動放置 |
 | `/slides` | 自動 | 任何專案 | 用 Chart.js 與 design token 做策略型 HTML 簡報，含文案公式與簡報結構建議。 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 | `/frontend-slides` | 自動 | 任何專案 | 從零或由 PPT／PPTX 轉換，做出動畫豐富的單一 HTML 簡報，用視覺探索幫你選風格。 | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) |
+| `/3d-construction-sequence` | 自動 | 任何專案 | 讓現有的 Three.js 建築或設備模型從結構線框逐步組裝成完成實體，可重播。 | 手動放置 |
+| `/3d-survey-scan` | 自動 | 任何專案 | 在現有 Three.js 場景加上可重播的掃描光波，沿模型邊線掃過建築、地形或水面。 | 手動放置 |
+| `/review-video-scenes` | 自動 | 任何專案 | 檢查影片剪輯、粗剪與教學片，找出贅詞、AI 味、不實宣稱、低解析度、畫面重疊等問題，列出附時間碼的修正清單。 | 手動放置 |
 
 ### 專案知識庫（7）
 

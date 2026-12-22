@@ -1,6 +1,6 @@
 // 由 sync-skills.mjs 產生，不要手動修改。
 window.SKILL_DECK = {
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-22",
   "skills": [
     {
       "name": "fe-issue",
@@ -1310,6 +1310,57 @@ window.SKILL_DECK = {
       "source": "zarazhangrui/frontend-slides",
       "sourceUrl": "https://github.com/zarazhangrui/frontend-slides",
       "installedAt": "2026-12-01",
+      "license": "",
+      "notes": []
+    },
+    {
+      "name": "3d-construction-sequence",
+      "category": "video",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "讓現有的 Three.js 建築或設備模型從結構線框逐步組裝成完成實體，可重播。",
+      "when": "想做 3D 建造過程、製作工序或分階段重建動畫時啟動。需要已有 Three.js 場景。",
+      "translated": true,
+      "source": "手動放置",
+      "sourceUrl": "",
+      "installedAt": "",
+      "license": "",
+      "notes": []
+    },
+    {
+      "name": "3d-survey-scan",
+      "category": "video",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "在現有 Three.js 場景加上可重播的掃描光波，沿模型邊線掃過建築、地形或水面。",
+      "when": "想要青色掃描線、測量掃描效果時啟動。需要已有 Three.js 場景。",
+      "translated": true,
+      "source": "手動放置",
+      "sourceUrl": "",
+      "installedAt": "",
+      "license": "",
+      "notes": []
+    },
+    {
+      "name": "review-video-scenes",
+      "category": "video",
+      "manual": false,
+      "anyProject": true,
+      "locations": [
+        "~/.claude/skills"
+      ],
+      "desc": "檢查影片剪輯、粗剪與教學片，找出贅詞、AI 味、不實宣稱、低解析度、畫面重疊等問題，列出附時間碼的修正清單。",
+      "when": "說「檢查影片」「看粗剪」「審分鏡」時啟動。修改既有場景前會先請你核准。",
+      "translated": true,
+      "source": "手動放置",
+      "sourceUrl": "",
+      "installedAt": "",
       "license": "",
       "notes": []
     },

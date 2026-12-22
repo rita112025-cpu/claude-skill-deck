@@ -180,11 +180,6 @@
       "desc": "針對一個計畫、決定或想法，連續不斷地追問下去，逼出盲點。",
       "when": "想要有人幫忙壓力測試自己的想法，或說出任何「grill」相關的觸發語時啟動。"
     },
-    "grill-me": {
-      "category": "personal",
-      "desc": "用連續追問的方式訪談，把一個計畫或設計磨得更扎實。",
-      "when": "想把某個計畫或設計想清楚、經得起質疑時啟動。"
-    },
     "grill-with-docs": {
       "category": "personal",
       "desc": "跟 grill-me 一樣是連續追問式訪談，但邊問邊順手產出 ADR 和名詞表等文件。",
@@ -742,6 +737,21 @@
       "category": "build",
       "desc": "用 Higgsfield 生成場景與運鏡，做出捲動時鏡頭連續飛越的 3D 世界著陸頁。",
       "when": "想要「3D 世界」主視覺、捲動電影感或微縮場景著陸頁時啟動。會用 Monid／Higgsfield 付費生成影片，使用前先確認費用。"
+    },
+    "3d-construction-sequence": {
+      "category": "video",
+      "desc": "讓現有的 Three.js 建築或設備模型從結構線框逐步組裝成完成實體，可重播。",
+      "when": "想做 3D 建造過程、製作工序或分階段重建動畫時啟動。需要已有 Three.js 場景。"
+    },
+    "3d-survey-scan": {
+      "category": "video",
+      "desc": "在現有 Three.js 場景加上可重播的掃描光波，沿模型邊線掃過建築、地形或水面。",
+      "when": "想要青色掃描線、測量掃描效果時啟動。需要已有 Three.js 場景。"
+    },
+    "review-video-scenes": {
+      "category": "video",
+      "desc": "檢查影片剪輯、粗剪與教學片，找出贅詞、AI 味、不實宣稱、低解析度、畫面重疊等問題，列出附時間碼的修正清單。",
+      "when": "說「檢查影片」「看粗剪」「審分鏡」時啟動。修改既有場景前會先請你核准。"
     }
   }
 }
