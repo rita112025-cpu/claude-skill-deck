@@ -1372,41 +1372,7 @@ window.SKILL_DECK = {
       "locations": [
         "~/.claude/skills"
       ],
-      "desc": "汐東捷運業主需求書附錄 C：管線佈設與共同管架施作原則查詢。",
-      "when": "",
-      "translated": true,
-      "source": "手動放置",
-      "sourceUrl": "",
-      "installedAt": "",
-      "license": "",
-      "notes": []
-    },
-    {
-      "name": "scada-basecom-evidence-audit",
-      "category": "kb",
-      "manual": false,
-      "anyProject": true,
-      "locations": [
-        "~/.claude/skills"
-      ],
-      "desc": "汐東／基隆 SCADA 文件盤點、證據分層與待確認事項查詢。",
-      "when": "",
-      "translated": true,
-      "source": "手動放置",
-      "sourceUrl": "",
-      "installedAt": "",
-      "license": "",
-      "notes": []
-    },
-    {
-      "name": "scada-xdmrt-tk01",
-      "category": "kb",
-      "manual": false,
-      "anyProject": true,
-      "locations": [
-        "~/.claude/skills"
-      ],
-      "desc": "汐止東湖線 SCADA 送審文件查詢：主控台、設備規格、EMC、電纜光纖。",
+      "desc": "捷運專案需求文件附錄：管線佈設與共同管架施作原則查詢。",
       "when": "",
       "translated": true,
       "source": "手動放置",
@@ -1442,23 +1408,6 @@ window.SKILL_DECK = {
       ],
       "desc": "從逐字稿產生會議紀錄 docx，一律套用 MINUTES_TEMPLATE 範本的樣式與多層級編號。",
       "when": "說「用逐字稿生成會議紀錄」「套用會議紀錄範本」時啟動。",
-      "translated": true,
-      "source": "手動放置",
-      "sourceUrl": "",
-      "installedAt": "",
-      "license": "",
-      "notes": []
-    },
-    {
-      "name": "xdmrt-pullbox-requirements",
-      "category": "kb",
-      "manual": false,
-      "anyProject": true,
-      "locations": [
-        "~/.claude/skills"
-      ],
-      "desc": "汐東捷運 SCADA 拉線箱規範查核：連續彎頭數、導線管尺寸、彎曲半徑、箱體材質與 IP、檢修空間、接地、標示，並可追溯原始 PDF 頁碼。",
-      "when": "查核拉線箱或接線盒設置，或要追溯規範出處與證據層級時啟動。",
       "translated": true,
       "source": "手動放置",
       "sourceUrl": "",
